@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340" role="img" aria-label="Interactive Browser Mini-Games Suite illustration">
+  <rect width="600" height="340" fill="#0B1120"/>
+  <!-- Tic-Tac-Toe grid -->
+  <g stroke="#38BDF8" stroke-width="3">
+    <line x1="145" y1="80" x2="145" y2="260"/><line x1="205" y1="80" x2="205" y2="260"/>
+    <line x1="85" y1="140" x2="265" y2="140"/><line x1="85" y1="200" x2="265" y2="200"/>
+  </g>
+  <circle cx="115" cy="110" r="16" fill="none" stroke="#818CF8" stroke-width="3"/>
+  <line x1="160" y1="155" x2="190" y2="185" stroke="#38BDF8" stroke-width="3"/>
+  <line x1="190" y1="155" x2="160" y2="185" stroke="#38BDF8" stroke-width="3"/>
+  <!-- Sudoku & Dodge blocks -->
+  <rect x="330" y="85" width="180" height="170" rx="12" fill="#0F172A" stroke="#818CF8" stroke-width="2"/>
+  <circle cx="420" cy="170" r="24" fill="#38BDF8" opacity="0.85"/>
+  <circle cx="370" cy="125" r="10" fill="#818CF8"/>
+  <circle cx="470" cy="215" r="10" fill="#818CF8"/>
+</svg>

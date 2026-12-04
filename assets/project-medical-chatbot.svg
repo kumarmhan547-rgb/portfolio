@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340" role="img" aria-label="Medical Diagnosis Chatbot illustration">
+  <defs>
+    <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <linearGradient id="a2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="340" fill="url(#g2)"/>
+  <rect x="110" y="45" width="380" height="250" rx="16" fill="#0F172A" stroke="url(#a2)" stroke-width="2"/>
+  <rect x="140" y="80" width="210" height="44" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-width="1.5"/>
+  <rect x="250" y="142" width="210" height="44" rx="10" fill="#1E293B" stroke="#818CF8" stroke-width="1.5"/>
+  <polyline points="140,245 200,245 220,215 245,270 270,230 295,245 460,245" fill="none" stroke="#38BDF8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M430 85 h16 v-16 h14 v16 h16 v14 h-16 v16 h-14 v-16 h-16 z" fill="url(#a2)"/>
+</svg>

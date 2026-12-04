@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340" role="img" aria-label="AI STEM Tutor illustration">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="a1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="340" fill="url(#g1)"/>
+  <g opacity="0.15" stroke="#38BDF8" stroke-width="1">
+    <line x1="0" y1="68" x2="600" y2="68"/><line x1="0" y1="136" x2="600" y2="136"/>
+    <line x1="0" y1="204" x2="600" y2="204"/><line x1="0" y1="272" x2="600" y2="272"/>
+    <line x1="120" y1="0" x2="120" y2="340"/><line x1="240" y1="0" x2="240" y2="340"/>
+    <line x1="360" y1="0" x2="360" y2="340"/><line x1="480" y1="0" x2="480" y2="340"/>
+  </g>
+  <rect x="85" y="55" width="430" height="230" rx="14" fill="#0F172A" stroke="url(#a1)" stroke-width="2"/>
+  <circle cx="112" cy="80" r="5" fill="#38BDF8"/><circle cx="130" cy="80" r="5" fill="#818CF8"/><circle cx="148" cy="80" r="5" fill="#64748B"/>
+  <text x="120" y="132" font-family="'JetBrains Mono', monospace" font-size="18" fill="#38BDF8">f(x) = ∫ e^(-x²) dx</text>
+  <rect x="120" y="155" width="320" height="10" rx="5" fill="#1E293B"/>
+  <rect x="120" y="155" width="230" height="10" rx="5" fill="url(#a1)"/>
+  <rect x="120" y="180" width="280" height="10" rx="5" fill="#1E293B"/>
+  <rect x="120" y="180" width="180" height="10" rx="5" fill="#38BDF8" opacity="0.6"/>
+  <circle cx="445" cy="215" r="36" fill="#1E293B" stroke="#38BDF8" stroke-width="2"/>
+  <text x="445" y="222" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="18" font-weight="700" fill="#818CF8">AI</text>
+</svg>

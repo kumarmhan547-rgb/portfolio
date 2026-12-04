@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340" role="img" aria-label="Trip Mate Startup Venture Blueprint illustration">
+  <rect width="600" height="340" fill="#0B1120"/>
+  <path d="M120 240 C200 110, 380 250, 480 100" fill="none" stroke="#38BDF8" stroke-width="3" stroke-dasharray="8 6"/>
+  <circle cx="120" cy="240" r="12" fill="#818CF8"/>
+  <circle cx="300" cy="175" r="12" fill="#38BDF8"/>
+  <circle cx="480" cy="100" r="14" fill="#818CF8"/>
+  <text x="300" y="290" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="18" font-weight="700" fill="#38BDF8">TRIP MATE // WADHWANI NEN</text>
+</svg>

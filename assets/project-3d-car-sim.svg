@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340" role="img" aria-label="3D Open-World Car Driving Simulation illustration">
+  <defs>
+    <linearGradient id="g4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="340" fill="url(#g4)"/>
+  <!-- Horizon & 3D wireframe terrain -->
+  <line x1="0" y1="180" x2="600" y2="180" stroke="#38BDF8" stroke-width="1.5" opacity="0.6"/>
+  <polygon points="80,180 170,105 260,180" fill="none" stroke="#818CF8" stroke-width="2"/>
+  <polygon points="350,180 440,90 530,180" fill="none" stroke="#38BDF8" stroke-width="2"/>
+  <line x1="300" y1="180" x2="40" y2="340" stroke="#38BDF8" stroke-width="1.5" opacity="0.5"/>
+  <line x1="300" y1="180" x2="560" y2="340" stroke="#38BDF8" stroke-width="1.5" opacity="0.5"/>
+  <line x1="300" y1="180" x2="300" y2="340" stroke="#818CF8" stroke-width="2" stroke-dasharray="14 10"/>
+  <text x="300" y="60" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="18" font-weight="700" fill="#38BDF8">THREE.JS // 3D OPEN WORLD</text>
+</svg>

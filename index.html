@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gandikota Mohan Kumar | B.Tech CSE (Data Science) &amp; ML Developer</title>
+  <meta name="description" content="Portfolio of Gandikota Mohan Kumar — B.Tech CSE (Data Science) undergraduate at SACET, Chirala. Building Machine Learning, Computer Vision, Full-Stack Web, and 3D interactive applications." />
+  <meta name="keywords" content="Gandikota Mohan Kumar, Data Science, Machine Learning, Computer Vision, Full-Stack Developer, Three.js, SACET, Bapatla, GATE DA" />
+  <meta name="author" content="Gandikota Mohan Kumar" />
+
+  <!-- Open Graph / Social Meta Tags -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Gandikota Mohan Kumar | Software Engineer &amp; ML Developer" />
+  <meta property="og:description" content="B.Tech CSE (Data Science) Undergraduate | Aspiring Software Engineer, Machine Learning &amp; Data Science Developer." />
+  <meta property="og:image" content="assets/avatar.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Gandikota Mohan Kumar | Portfolio" />
+  <meta name="twitter:description" content="Machine Learning, Computer Vision, Full-Stack Web &amp; Interactive 3D Developer." />
+
+  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-container">
+      <a href="#top" class="brand" aria-label="Gandikota Mohan Kumar Home">
+        <span class="brand-bracket">&lt;</span>GMK<span class="brand-bracket">/&gt;</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#credentials">Credentials</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle light and dark mode" title="Toggle theme">
+          <span class="theme-icon-dark" aria-hidden="true">☀️</span>
+          <span class="theme-icon-light" aria-hidden="true">🌙</span>
+        </button>
+
+        <button id="menu-toggle" class="icon-btn mobile-only" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span class="hamburger" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-drawer" class="mobile-drawer" hidden>
+      <nav aria-label="Mobile Navigation">
+        <a href="#about" class="drawer-link">About</a>
+        <a href="#skills" class="drawer-link">Skills</a>
+        <a href="#projects" class="drawer-link">Projects</a>
+        <a href="#credentials" class="drawer-link">Credentials</a>
+        <a href="#contact" class="drawer-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Bapatla, Andhra Pradesh, India</span>
+          </div>
+
+          <h1 id="hero-heading" class="hero-title">
+            Gandikota Mohan Kumar
+            <span class="telugu-accent" lang="te">గండికోట మోహన్ కుమార్</span>
+          </h1>
+
+          <p class="hero-tagline">
+            B.Tech CSE (Data Science) Undergraduate | Aspiring Software Engineer, Machine Learning &amp; Data Science Developer
+          </p>
+
+          <div class="typing-wrapper" aria-live="polite">
+            <span class="typing-prefix">&gt;_</span>
+            <span id="typing-text" class="typing-text"></span>
+            <span class="typing-cursor" aria-hidden="true">|</span>
+          </div>
+
+          <div class="hero-ctas">
+            <a href="#projects" class="btn btn-primary">Explore Projects</a>
+            <a href="https://github.com/kumarmhan547-rgb" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              GitHub Profile
+            </a>
+            <button id="hero-copy-email" type="button" class="btn btn-outline" data-email="kumarmhan547@gmail.com">
+              Copy Email
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="avatar-card glass-card">
+            <img src="assets/avatar.svg" alt="Gandikota Mohan Kumar developer avatar" width="320" height="320" class="avatar-img" />
+            <div class="avatar-meta">
+              <span class="mono-tag">CSE (Data Science)</span>
+              <span class="mono-tag">GATE DA Aspirant</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="section" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 // ABOUT ME</span>
+          <h2 id="about-heading" class="section-title">Engineering Intelligence &amp; Interactive Software</h2>
+        </div>
+
+        <div class="about-card glass-card reveal">
+          <p>
+            I am a 3rd-year Bachelor of Technology (B.Tech) student in <strong>Computer Science and Engineering (Specialization: Data Science)</strong> at <strong>St. Ann's College of Engineering &amp; Technology (SACET), Chirala, Andhra Pradesh</strong> (affiliated with JNTUK). My academic foundation pairs core computer science principles with statistical modeling, optimization, and modern software engineering.
+          </p>
+          <p>
+            I focus on building practical, high-impact software across <strong>Machine Learning, Exploratory Data Analysis, Computer Vision, Full-Stack Web Development, and interactive 3D browser simulations</strong>. Alongside shipping hackathon prototypes and web applications, I am actively preparing for the <strong>GATE Data Science &amp; AI (GATE DA)</strong> examination and campus placements.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section id="skills" class="section" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">02 // TECHNICAL SKILLS</span>
+          <h2 id="skills-heading" class="section-title">Categorized Tech Stack</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card glass-card reveal">
+            <div class="skill-card-header">
+              <h3>Programming Languages</h3>
+              <span class="skill-badge">Core</span>
+            </div>
+            <ul class="tag-list">
+              <li>Python</li>
+              <li>Java</li>
+              <li>JavaScript (ES6+)</li>
+              <li>SQL</li>
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>LaTeX</li>
+            </ul>
+          </article>
+
+          <article class="skill-card glass-card reveal">
+            <div class="skill-card-header">
+              <h3>AI, Machine Learning &amp; Computer Vision</h3>
+              <span class="skill-badge">Specialization</span>
+            </div>
+            <ul class="tag-list">
+              <li>Machine Learning</li>
+              <li>Exploratory Data Analysis (EDA)</li>
+              <li>Optimization Techniques</li>
+              <li>OpenCV</li>
+              <li>MediaPipe</li>
+              <li>Google AI Studio</li>
+              <li>Hugging Face</li>
+              <li>Multi-Provider LLM Routing (OmniRoute)</li>
+            </ul>
+          </article>
+
+          <article class="skill-card glass-card reveal">
+            <div class="skill-card-header">
+              <h3>Web, 3D &amp; Databases</h3>
+              <span class="skill-badge">Engineering</span>
+            </div>
+            <ul class="tag-list">
+              <li>Full-Stack Web Development</li>
+              <li>Three.js</li>
+              <li>PostgreSQL</li>
+              <li>Responsive UI/UX Design</li>
+            </ul>
+          </article>
+
+          <article class="skill-card glass-card reveal">
+            <div class="skill-card-header">
+              <h3>Cloud, DevOps &amp; Developer Tools</h3>
+              <span class="skill-badge">Workflow</span>
+            </div>
+            <ul class="tag-list">
+              <li>Cloud Computing</li>
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>Visual Studio Code</li>
+              <li>Google Colab</li>
+              <li>Render</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section id="projects" class="section" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">03 // FEATURED PROJECTS</span>
+          <h2 id="projects-heading" class="section-title">Selected Builds &amp; Prototypes</h2>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button type="button" class="filter-btn" data-filter="ai-ml" role="tab" aria-selected="false">AI &amp; ML</button>
+          <button type="button" class="filter-btn" data-filter="3d-cv" role="tab" aria-selected="false">3D &amp; Computer Vision</button>
+          <button type="button" class="filter-btn" data-filter="web-ventures" role="tab" aria-selected="false">Web &amp; Ventures</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- 1. AI STEM Tutor -->
+          <article class="project-card glass-card reveal" data-category="ai-ml">
+            <div class="project-thumb">
+              <img src="assets/project-ai-stem-tutor.svg" alt="AI STEM Tutor preview" loading="lazy" width="600" height="340" />
+              <span class="project-cat">AI &amp; ML</span>
+            </div>
+            <div class="project-body">
+              <h3>AI STEM Tutor</h3>
+              <p>AI-powered personalized STEM learning companion built as a hackathon web prototype to deliver interactive step-by-step explanations for technical subjects.</p>
+              <ul class="tech-tags">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>Generative AI APIs</li>
+              </ul>
+              <div class="project-actions">
+                <a href="https://github.com/kumarmhan547-rgb/ai-stem-tutor" target="_blank" rel="noopener noreferrer" class="project-link">
+                  View on GitHub &rarr;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. Medical Diagnosis Chatbot -->
+          <article class="project-card glass-card reveal" data-category="ai-ml">
+            <div class="project-thumb">
+              <img src="assets/project-medical-chatbot.svg" alt="Medical Diagnosis Chatbot preview" loading="lazy" width="600" height="340" />
+              <span class="project-cat">AI &amp; ML</span>
+            </div>
+            <div class="project-body">
+              <h3>Medical Diagnosis Chatbot</h3>
+              <p>Hackathon web prototype designed to assist users with preliminary symptom analysis and structured healthcare guidance through a conversational interface.</p>
+              <ul class="tech-tags">
+                <li>Python</li>
+                <li>Web UI</li>
+                <li>Conversational AI</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 3. Webcam Hand-Gesture Controlled Car Racing Game -->
+          <article class="project-card glass-card reveal" data-category="3d-cv">
+            <div class="project-thumb">
+              <img src="assets/project-hand-gesture-racing.svg" alt="Webcam Hand-Gesture Controlled Car Racing Game preview" loading="lazy" width="600" height="340" />
+              <span class="project-cat">3D &amp; Computer Vision</span>
+            </div>
+            <div class="project-body">
+              <h3>Webcam Hand-Gesture Controlled Car Racing Game</h3>
+              <p>Real-time computer-vision game controlled touch-free via live webcam hand-tracking landmarks mapped to steering and acceleration controls.</p>
+              <ul class="tech-tags">
+                <li>Python</li>
+                <li>OpenCV</li>
+                <li>MediaPipe</li>
+                <li>Web Technologies</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 4. 3D Open-World Car Driving Simulation -->
+          <article class="project-card glass-card reveal" data-category="3d-cv">
+            <div class="project-thumb">
+              <img src="assets/project-3d-car-sim.svg" alt="3D Open-World Car Driving Simulation preview" loading="lazy" width="600" height="340" />
+              <span class="project-cat">3D &amp; Computer Vision</span>
+            </div>
+            <div class="project-body">
+              <h3>3D Open-World Car Driving Simulation</h3>
+              <p>Interactive browser-based 3D open-world driving simulation featuring real-time vehicle physics, camera tracking, and dynamic 3D environment rendering.</p>
+              <ul class="tech-tags">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>Three.js</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 5. College Project Hub -->
+          <article class="project-card glass-card reveal" data-category="web-ventures">
+            <div class="project-thumb">
+              <img src="assets/project-college-hub.svg" alt="College Project Hub preview" loading="lazy" width="600" height="340" />
+              <span class="project-cat">Web &amp; Ventures</span>
+            </div>
+            <div class="project-body">
+              <h3>College Project Hub (<code>college-project-hub</code>)</h3>
+              <p>Responsive academic project showcase portal engineered with semantic layouts, optimized <code>object-fit</code> media rendering, lazy loading, and structured asset management.</p>
+              <ul class="tech-tags">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>Git</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 6. Interactive Browser Mini-Games Suite -->
+          <article class="project-card glass-card reveal" data-category="3d-cv">
+            <div class="project-thumb">
+              <img src="assets/project-mini-games.svg" alt="Interactive Browser Mini-Games Suite preview" loading="lazy" width="600" height="340" />
+              <span class="project-cat">3D &amp; Computer Vision</span>
+            </div>
+            <div class="project-body">
+              <h3>Interactive Browser Mini-Games Suite</h3>
+              <p>Suite of zero-dependency, single-file browser games including an unbeatable/adaptive Human vs. Computer Tic-Tac-Toe, a Three-Level Sudoku Puzzle, and a Cursor-Dodge Escape Game.</p>
+              <ul class="tech-tags">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>Vanilla JavaScript</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 7. Trip Mate — Startup Venture Blueprint -->
+          <article class="project-card glass-card reveal" data-category="web-ventures">
+            <div class="project-thumb">
+              <img src="assets/project-trip-mate.svg" alt="Trip Mate Startup Venture Blueprint preview" loading="lazy" width="600" height="340" />
+              <span class="project-cat">Web &amp; Ventures</span>
+            </div>
+            <div class="project-body">
+              <h3>Trip Mate — Startup Venture Blueprint</h3>
+              <p>Collaborative travel and student venture concept developed under the <strong>Wadhwani NEN Ignite</strong> entrepreneurship program.</p>
+              <ul class="tech-tags">
+                <li>Product Strategy</li>
+                <li>Business Modeling</li>
+                <li>Venture Design</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education, Certifications & Coding Profiles Section -->
+    <section id="credentials" class="section" aria-labelledby="credentials-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">04 // CREDENTIALS &amp; PROFILES</span>
+          <h2 id="credentials-heading" class="section-title">Education, Certifications &amp; Coding Labs</h2>
+        </div>
+
+        <div class="credentials-grid">
+          <!-- Column 1: Education & Certifications -->
+          <div class="credential-col glass-card reveal">
+            <h3>Education &amp; Certifications</h3>
+
+            <div class="credential-block">
+              <span class="credential-label">Education</span>
+              <h4>B.Tech in Computer Science &amp; Engineering (Data Science)</h4>
+              <p>St. Ann's College of Engineering &amp; Technology (SACET), Chirala, AP <em>(3rd Year, Ongoing)</em></p>
+            </div>
+
+            <div class="credential-block">
+              <span class="credential-label">Certifications &amp; Programs</span>
+              <ul class="credential-list">
+                <li>
+                  <strong>NPTEL Cloud Computing Certification</strong> — Completed 12-week course and proctored examination (Nov 2026)
+                </li>
+                <li>
+                  <strong>Wadhwani NEN Ignite Program</strong> — Entrepreneurship cohort participant &amp; venture milestone contributor (<em>Trip Mate</em>)
+                </li>
+                <li>
+                  <strong>Spoken Tutorial Certifications (IIT Bombay)</strong> — Certified in <strong>JavaScript</strong> and <strong>LaTeX</strong>
+                </li>
+                <li>
+                  <strong>Skill India / SkillCourse Certification</strong> — <em>Easy Steps to Interview Success</em> (Nov 2026)
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Column 2: Competitive Coding & Labs -->
+          <div class="credential-col glass-card reveal">
+            <h3>Competitive Coding &amp; Labs</h3>
+
+            <div class="credential-block">
+              <span class="credential-label">Coding Platforms &amp; Cloud Labs</span>
+              <ul class="credential-list">
+                <li>
+                  <strong>HackerRank</strong> — Active problem solver; participated in SACET Talentio &amp; Orchestrate coding contests
+                </li>
+                <li>
+                  <strong>CodeTantra</strong> — Structured Python, Java, and Data Structures evaluations
+                </li>
+                <li>
+                  <strong>Google Cloud Skills Boost &amp; Unstop</strong> — Hands-on cloud lab modules and technical challenges
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">05 // CONTACT</span>
+          <h2 id="contact-heading" class="section-title">Let's Connect &amp; Build</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card glass-card reveal">
+            <h3>Direct Contact</h3>
+            <p class="contact-intro">Open to software engineering internships, ML/Data Science collaborations, and hackathon teams.</p>
+
+            <ul class="contact-details">
+              <li>
+                <span class="detail-label">Email</span>
+                <div class="detail-value-row">
+                  <a href="mailto:kumarmhan547@gmail.com">kumarmhan547@gmail.com</a>
+                  <button id="contact-copy-email" type="button" class="mini-copy-btn" data-email="kumarmhan547@gmail.com" aria-label="Copy email address">
+                    Copy
+                  </button>
+                </div>
+              </li>
+              <li>
+                <span class="detail-label">GitHub</span>
+                <a href="https://github.com/kumarmhan547-rgb" target="_blank" rel="noopener noreferrer">https://github.com/kumarmhan547-rgb</a>
+              </li>
+              <li>
+                <span class="detail-label">Location</span>
+                <span>Bapatla, Andhra Pradesh, India</span>
+              </li>
+            </ul>
+          </div>
+
+          <form id="contact-form" class="contact-form glass-card reveal" novalidate>
+            <h3>Send a Message</h3>
+            <div class="form-group">
+              <label for="contact-name">Name</label>
+              <input id="contact-name" name="name" type="text" required placeholder="Your full name" autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="contact-email">Email</label>
+              <input id="contact-email" name="email" type="email" required placeholder="you@example.com" autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label for="contact-subject">Subject</label>
+              <input id="contact-subject" name="subject" type="text" required placeholder="Internship, Collaboration, or Project Inquiry" />
+            </div>
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" rows="4" required placeholder="Write your message here..."></textarea>
+            </div>
+            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+            <button type="submit" class="btn btn-primary btn-full">Open Email Draft</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Gandikota Mohan Kumar. Built with clean code in Bapatla, India.</p>
+      <a href="#top" class="back-to-top" aria-label="Back to top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
